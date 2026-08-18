@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Size guide" };
+export default function Page() { return <div className="container-page min-h-[65vh] py-16 lg:py-24"><div className="max-w-2xl"><p className="eyebrow text-brand">Fit notes</p><h1 className="display mt-3 text-[40px] sm:text-[48px]">Size guide</h1><div className="mt-8 rounded-[6px] border border-border bg-surface p-6 text-sm">[SIZE GUIDE DATA REQUIRED FROM BUSINESS OWNER]</div><p className="mt-6 leading-7 text-text-secondary">Body and garment measurements are intentionally not estimated. Contact AnkaraWears for help before placing an order.</p></div></div>; }
